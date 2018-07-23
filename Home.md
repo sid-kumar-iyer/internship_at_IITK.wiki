@@ -67,6 +67,7 @@ Create a folder with some name and extract the zip file there
 Create two sub-folder name  **images and json**
 
 Run the file on command line by:
+
 ** python3 snapping.py **
 
 ***all the images related will be in the images folder with their parent name with addition to 1-4 and the related json file will be in json folder with the parent image name.**
