@@ -20,7 +20,7 @@ All points related to an image saved in a json file name **wts.json**
 
 
 
-                                               **INPUTS for weightsnew.py**
+ **INPUTS for weightsnew.py**
 
 An input file wts.json from snapping.py
 
@@ -42,7 +42,7 @@ dis_value=3 (default value for weight if we go beyond the image size)
 
 
 
-                                          ** INPUTS for check.py**
+** INPUTS for check.py**
 
 Input is taken from check_data.json,check1_data.json,check2_data.json which is generated from weightsnew.py
 
@@ -53,7 +53,8 @@ Red dot on image represents  the starting point on line and the blue dot represe
 
 
 
-                                                 **How to run**
+
+**How to run**
 
 
 Create a folder with some name and extract the zip file there
@@ -74,6 +75,8 @@ Images folder will contain abc1,abc2,abc3,abc4
 4:image where points indicate the abrupt weight values
 And 
 json folder will contain abc.json
+
+
 
 
 **Link To Presentation:**
