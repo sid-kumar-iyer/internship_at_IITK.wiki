@@ -19,6 +19,8 @@ All points related to an image saved in a json file name **wts.json**
 
 
 
+***
+
 
  **INPUTS for weightsnew.py**
 
@@ -40,6 +42,8 @@ dis_value=3 (default value for weight if we go beyond the image size)
 
 
 
+***
+
 
 
 ** INPUTS for check.py**
@@ -51,6 +55,9 @@ The main idea of this function is to check which points are giving high values f
 
 Red dot on image represents  the starting point on line and the blue dot represents the point where it crosses the check value
 
+
+
+***
 
 
 
@@ -77,6 +84,8 @@ And
 json folder will contain abc.json
 
 
+
+***
 
 
 **Link To Presentation:**
