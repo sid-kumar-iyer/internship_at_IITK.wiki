@@ -22,7 +22,7 @@ All points related to an image saved in a json file name **wts.json**
 ***
 
 
- **INPUTS for weightsnew.py**
+**INPUTS for weightsnew.py**
 
 An input file wts.json from snapping.py
 
@@ -45,8 +45,7 @@ dis_value=3 (default value for weight if we go beyond the image size)
 ***
 
 
-
-** INPUTS for check.py**
+**INPUTS for check.py**
 
 Input is taken from check_data.json,check1_data.json,check2_data.json which is generated from weightsnew.py
 
@@ -68,7 +67,7 @@ Create a folder with some name and extract the zip file there
 Create two sub-folder name  **images and json**
 
 Run the file on command line by:
-       ** python3 snapping.py **
+** python3 snapping.py **
 
 ***all the images related will be in the images folder with their parent name with addition to 1-4 and the related json file will be in json folder with the parent image name.**
 
