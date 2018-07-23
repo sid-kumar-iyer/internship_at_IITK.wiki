@@ -1,4 +1,4 @@
-                                               **INPUTS for snapping.py**
+**INPUTS for snapping.py**
 
 Path = path to the folder where your images are stored (you can also choose which extension image you want to take)
 
