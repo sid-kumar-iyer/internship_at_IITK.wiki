@@ -1,6 +1,6 @@
 **Working**
 
-After applying houghline the image we get a set of lines for each line in the image.
+After applying houghline on the parent image we get a set of lines for each line in the image.
 Snapping helps in converting each set of lines into a single line.
 
 
