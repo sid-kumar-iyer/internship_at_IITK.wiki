@@ -5,9 +5,8 @@ Create a folder with some name and save the .py files  there.
 Create two sub-folder name  **images and json**  
 .  
 
-Run the file on command line by:
-
- **python3 snapping.py**  
+Run the file on command line by:  
+**python3 snapping.py**  
 
 You can also tweak the parameters from snapping.py 
 
