@@ -13,14 +13,14 @@ An input file wts.json from snapping.py
 
 chk= weight threshold for checking if weightvalue is too high 
 
-x=bnd
+x=bnd  
 (i=first_values_from_data
-,inc_r=.5,(granularity of r )
-thresh_wt=0.3,(threshold for the pixel value)
-img=img,
-sample=5,(number of samples to be taken on a line)
-dis_value=3 (default value for weight if we go beyond the image size)
-)
+,inc_r=.5,(granularity of r )  
+thresh_wt=0.3,(threshold for the pixel value)  
+img=img,  
+sample=5,(number of samples to be taken on a line)  
+dis_value=3 (default value for weight if we go beyond the image size)  
+)  
 
 **Format of data in final.json:**
 [ label, x1, x2, y1, y2, weight_of_the_line ]
