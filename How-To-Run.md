@@ -1,10 +1,9 @@
 **How to run**
 
 
-Create a folder with some name and extract the zip file there
+Create a folder with some name and Download the .py files  there  
 Create two sub-folder name  **images and json**  
-
-Download the .py files.  
+.  
 
 Run the file on command line by:
 
