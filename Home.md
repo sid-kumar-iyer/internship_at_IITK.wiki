@@ -9,7 +9,12 @@ Path = path to the folder where your images are stored (you can also choose whic
 
 **Parametres for houghline**
 lines = cv.HoughLinesP
-(img, r_granularity=0.1,theta_granularity=.001,threshold=10,minLineLength=10,maxLineGap=10)
+(img,
+ r_granularity=0.1,
+theta_granularity=.001,
+threshold=10,
+minLineLength=10,
+maxLineGap=10)
 
 
 All points related to an image saved in a json file name **wts.json**
