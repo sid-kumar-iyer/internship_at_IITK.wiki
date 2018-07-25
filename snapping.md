@@ -16,8 +16,8 @@ Path = path to the folder where your images are stored (you can also choose whic
 
 **Parametres for houghline**
 
-lines = cv.HoughLinesP
-(
+lines = cv.HoughLinesP  
+(  
 img,  
 r_granularity=0.1,  
 theta_granularity=.001,  
@@ -26,7 +26,7 @@ minLineLength=10,
 maxLineGap=10,  
 )
 
-lines will contain all the lines of houghline output in the form of:  
+lines is a list of all data which contain all the lines of houghline output in the form of:  
 [x1,y1,x2,y2]
 
 
