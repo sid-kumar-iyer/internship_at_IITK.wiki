@@ -2,10 +2,10 @@ Welcome to internship_at_IITK wiki !!!
 
 **INDEX**
 
-*Snapping  
-*Weights  
-*Check  
-*How To Run  
+* Snapping  
+* Weights  
+* Check  
+* How To Run  
 
 
 **Link To Presentation:**
