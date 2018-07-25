@@ -1,4 +1,4 @@
-**# _Welcome to internship_at_IITK wiki !!!_**
+# Welcome to internship_at_IITK wiki !!!
 
 **INDEX**
 
