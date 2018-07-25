@@ -11,15 +11,15 @@ Run the file on command line by:
 ***all the images related will be in the images folder with their parent name with addition to 1-4 and the related json file will be in json folder with the parent image name.**
 
 **Example:**
-If parent image name in abc.png
-
-Images folder will contain abc1,abc2,abc3,abc4
-1:proper houghline image with all lines
-2:snapped lines overlapped on origInal image
-3:lines after snapping on a black background
-4:image where points indicate the abrupt weight values
-And 
-json folder will contain abc.json
+If parent image name in abc.png  
+  
+Images folder will contain abc1,abc2,abc3,abc4  
+1:proper houghline image with all lines  
+2:snapped lines overlapped on origInal image  
+3:lines after snapping on a black background  
+4:image where points indicate the abrupt weight values  
+And   
+json folder will contain abc.json  
 
 
 
