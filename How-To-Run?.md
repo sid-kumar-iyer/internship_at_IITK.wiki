@@ -26,13 +26,13 @@ If parent image name in abc.png
   
 Images folder will contain abc1,abc2,abc3,abc4  
 
-1:proper houghline image with all lines  
+1: proper houghline image with all lines  
 
-2:snapped lines overlapped on origInal image 
+2: snapped lines overlapped on origInal image 
  
-3:lines after snapping on a black background  
+3: lines after snapping on a black background  
 
-4:image where points indicate the abrupt weight values 
+4: image where points indicate the abrupt weight values 
  
 And
    
