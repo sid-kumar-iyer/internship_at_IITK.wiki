@@ -1,4 +1,13 @@
-**How to run**
+*REQUIRED PACKAGES*
+
+1. OpenCV
+2. Numpy
+3. Json
+4. PIL
+
+
+
+**How to run?**
 
 
 Create a folder with some name and save the .py files  there.  
