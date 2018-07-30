@@ -32,9 +32,9 @@ dis_value=3 (default value for weight if we go beyond the image size)
 
 **PROCESS**
 
-To start with we take each line from the data set and jump to that particular pixel in the original image(box+thresh).
-Now on this line we take a n number of samples.
-Example:
-If we take a point on a line we calculate the pixel value there by the method of interpolation and start moving in the 
-normal direction till we get a threshold difference in pixel values.
-In this way we calculate the values of n samples taken on the line and take their average/2 which becomes the width of the wall.  
+To start with we take each line from the data set and jump to that particular pixel in the original image(box+thresh).  
+Now on this line we take a n number of samples.  
+Example:  
+If we take a point on a line we calculate the pixel value there by the method of interpolation and start moving in the   
+normal direction till we get a threshold difference in pixel values.  
+In this way we calculate the values of n samples taken on the line and take their average/2 which becomes the width of the   wall.    
