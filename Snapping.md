@@ -38,3 +38,13 @@ All points related to an image saved in a json file name **wts.json**
 
 
 ***
+
+
+**PROCESS**
+
+First we apply probabilistic houghline on the image to get the raw structure of the image.
+After that we iterate through each line from the dataset and form bins.
+Bins are a list of set of lines having approx same  slope and are within a proximity.
+Now we take out parameters of bins and derive alphas of each line in the bin.
+The last step includes partitioning of alphas within a bin.
+After deriving all this we can use these alphas to form points and thus we get our final result by plotting them.   
