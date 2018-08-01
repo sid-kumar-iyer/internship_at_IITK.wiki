@@ -48,3 +48,8 @@ Bins are a list of set of lines having approx same  slope and are within a proxi
 Now we take out parameters of bins and derive alphas of each line in the bin.  
 The last step includes partitioning of alphas within a bin.  
 After deriving all this we can use these alphas to form points and thus we get our final result by plotting them.     
+
+
+
+![image](https://github.com/sid-kumar-iyer/internship_at_IITK/blob/master/IMG_20180801_185430.jpg?raw=true)
+![image](https://github.com/sid-kumar-iyer/internship_at_IITK/blob/master/IMG_20180801_185503.jpg?raw=true)
