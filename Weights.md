@@ -41,4 +41,8 @@ If we take a point on a line we calculate the pixel value there by the method of
 start moving in the normal direction till we get a threshold difference in pixel values.  
 
   
-In this way we calculate the values of n samples taken on the line and take their average/2 which becomes the width of the   wall.    
+In this way we calculate the values of n samples taken on the line and take their average/2 which becomes the width of the   wall.      
+
+
+![image](https://github.com/sid-kumar-iyer/internship_at_IITK/blob/master/IMG_20180801_191811.jpg?raw=true)
+![image](https://github.com/sid-kumar-iyer/internship_at_IITK/blob/master/IMG_20180801_191824.jpg?raw=true)
